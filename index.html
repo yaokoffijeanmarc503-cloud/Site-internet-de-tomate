@@ -8,6 +8,7 @@
   <style>
     :root { --vert: #1e6b3a; --vert-clair: #e8f3ec; --or: #d9a31a; --texte: #24302a; }
     * { box-sizing: border-box; }
+    html { scroll-padding-top: 80px; }
     body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--texte); background: #fbfaf6; line-height: 1.65; }
     a { color: var(--vert); }
 
@@ -208,5 +209,18 @@
     © 2026 GSP AgriTech &amp; Trade, Côte d’Ivoire
   </footer>
 
+  <script>
+    // Décale le défilement vers une section de la hauteur réelle de la barre du menu,
+    // pour que le titre ne passe pas dessous (la barre est plus haute sur téléphone).
+    (function () {
+      var barre = document.querySelector('.barre');
+      if (!barre) return;
+      function ajuster() {
+        document.documentElement.style.scrollPaddingTop = (barre.offsetHeight + 12) + 'px';
+      }
+      ajuster();
+      window.addEventListener('resize', ajuster);
+    })();
+  </script>
 </body>
 </html>

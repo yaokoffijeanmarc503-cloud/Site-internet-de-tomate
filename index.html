@@ -40,6 +40,13 @@
     .vision p { max-width: 820px; font-size: 1.05em; }
 
     .contact { text-align: center; }
+    .tableau { overflow-x: auto; margin: 18px 0; }
+    table { border-collapse: collapse; width: 100%; min-width: 560px; background: white; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #e3e3e3; text-align: left; vertical-align: top; font-size: 0.95em; }
+    th { background: var(--vert); color: white; }
+    .note { font-size: 0.9em; color: #5a645e; }
+    .liste-pays { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+    .liste-pays ul { padding-left: 18px; margin: 6px 0 0; }
     footer { background: #16261c; color: #d8e2dc; text-align: center; padding: 26px 16px; font-size: 0.95em; }
 
     @media (max-width: 600px) {
@@ -59,6 +66,7 @@
         <a href="#presentation">Présentation</a>
         <a href="#activites">Activités</a>
         <a href="#projets">Projets</a>
+        <a href="#irrigation">Irrigation</a>
         <a href="#vision">Vision</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -117,6 +125,58 @@
       <h3>Tomate irriguée à Yamoussoukro</h3>
       <p>Culture de tomate de plein champ en goutte-à-goutte : démarrage sur 1 hectare, puis extension progressive jusqu’à 5 hectares. Variété, calendrier, budget, rentabilité et risques sont détaillés dans le plan d’affaires.</p>
       <p style="margin-top:16px"><a class="bouton" href="business-plan-tomate-yamoussoukro.pdf" target="_blank" rel="noopener">Télécharger le plan d’affaires (PDF)</a></p>
+    </div>
+  </section>
+
+  <section id="irrigation">
+    <h2>Irrigation goutte-à-goutte : composants et prix</h2>
+    <p>Un système goutte-à-goutte pour le maraîchage (tomate, piment, oignon…) se compose des éléments suivants :</p>
+    <div class="grille">
+      <div class="carte"><h3>Source d’eau et pompe</h3><p>Forage, puits, cours d’eau ou bas-fond. La pompe (électrique, thermique ou solaire) pousse l’eau dans le réseau.</p></div>
+      <div class="carte"><h3>Filtration</h3><p>Filtre à disques ou à tamis (parfois à sable en premier) pour retirer sable, limon et algues qui bouchent les goutteurs.</p></div>
+      <div class="carte"><h3>Fertirrigation</h3><p>Injecteur venturi, cuve d’engrais ou pompe doseuse pour apporter les engrais avec l’eau.</p></div>
+      <div class="carte"><h3>Vannes et contrôle</h3><p>Vannes manuelles, clapet anti-retour, régulateur de pression, ventouse (purge d’air), manomètre et compteur d’eau.</p></div>
+      <div class="carte"><h3>Conduites</h3><p>Conduite principale et porte-rampes en polyéthylène (PE) ou PVC qui amènent l’eau jusqu’aux lignes de culture.</p></div>
+      <div class="carte"><h3>Lignes goutte-à-goutte</h3><p>Tuyaux de 16 mm avec goutteurs intégrés (tous les 20 à 40 cm), posés le long des rangs, avec bouchons ou vannes de purge en bout de ligne.</p></div>
+    </div>
+    <p class="note">Source : Netafim, <a href="https://www.netafim.com/globalassets/local/uae/irrigating-the-future-pdfs/drip-irrigation---understanding-the-basics.pdf" target="_blank" rel="noopener">Drip irrigation – understanding the basics</a>.</p>
+
+    <h3>Comparaison de prix : ligne goutte-à-goutte 16 mm, 100 m</h3>
+    <p>Prix publics relevés en ligne en décembre 2026, dans quatre pays fournisseurs. Conversion en FCFA à titre indicatif.</p>
+    <div class="tableau">
+      <table>
+        <tr><th>Pays</th><th>Produit relevé</th><th>Prix</th><th>≈ FCFA</th></tr>
+        <tr><td>Israël</td><td>Tuyau goutte-à-goutte 16 mm, 100 m, goutteur tous les 50 cm (<a href="https://www.hadarnoy.co.il/product-category/%D7%98%D7%A4%D7%98%D7%95%D7%A3/" target="_blank" rel="noopener">Hadar Noy</a>)</td><td>185 ₪</td><td>34 300</td></tr>
+        <tr><td>Allemagne</td><td>PoliFlat T-500, 16 mm, 100 m, 33 cm, 2 L/h (<a href="https://dvs-beregnung.de/tuyau-darrosage-100m-poliflat-t-500-pc-as-16mm-ad-33-cm-20l-h" target="_blank" rel="noopener">DVS Beregnung</a>)</td><td>95,08 € TTC</td><td>62 400</td></tr>
+        <tr><td>France</td><td>Ligne 16 mm, 2 L/h, rouleau de 50 m, soit 67,98 € pour 100 m (<a href="https://www.leroymerlin.fr/produits/ligne-goutte-a-goutte-16-mm-2-0-lph-50m-tuyau-irrigation-noir-professionnel-pour-jardin-verger-et-agriculture-haute-resistance-au-colmatage-73079013.html" target="_blank" rel="noopener">Leroy Merlin</a>, vendeur partenaire)</td><td>33,99 € / 50 m</td><td>44 600 (pour 100 m)</td></tr>
+        <tr><td>Pays-Bas</td><td>Lignes 16 mm, 100 m, 33 cm : de Bradas (1,6 L/h) à Rain Bird (<a href="https://www.beslist.nl/products/tuin_accessoires/r/druppelslang_100m/" target="_blank" rel="noopener">comparateur Beslist</a>)</td><td>29,16 à 98,99 €</td><td>19 100 à 64 900</td></tr>
+      </table>
+    </div>
+    <p class="note"><b>À lire avant d’utiliser ces chiffres :</b> ce sont des prix de détail pour particuliers, pas des prix professionnels par grande quantité, et ce ne sont pas des offres de GSP AgriTech &amp; Trade. Les produits ne sont pas strictement identiques (épaisseur, débit, espacement des goutteurs). Le transport jusqu’en Côte d’Ivoire, les droits de douane et la TVA locale ne sont pas inclus. Taux utilisés : 1 € = 655,957 FCFA (parité fixe) ; 1 ₪ ≈ 185 FCFA (taux du marché, Wise, décembre 2026, variable).</p>
+
+    <h3>Fabricants et fournisseurs par pays</h3>
+    <div class="liste-pays">
+      <div class="carte"><h3>Israël</h3><ul>
+        <li><b>Netafim</b> : leader mondial du goutte-à-goutte</li>
+        <li><b>Rivulis</b> : micro-irrigation (marques Rivulis, Eurodrip, Manna)</li>
+        <li><b>NaanDanJain</b> : goutteurs, asperseurs (groupe Jain)</li>
+        <li><b>Metzerplas</b> : lignes goutte-à-goutte</li>
+        <li><b>Amiad</b> : filtres</li>
+      </ul></div>
+      <div class="carte"><h3>Allemagne</h3><ul>
+        <li><b>DVS Beregnung</b> : boutique en ligne d’irrigation (livre en Europe)</li>
+        <li><b>Netafim Deutschland GmbH</b> : filiale de Netafim</li>
+        <li><b>Cordes-Beregnung</b> : distributeur d’irrigation agricole</li>
+      </ul></div>
+      <div class="carte"><h3>Pays-Bas</h3><ul>
+        <li><b>Agrifer</b> : systèmes d’irrigation et culture hors-sol, actif en Côte d’Ivoire</li>
+        <li><b>Netafim Netherlands B.V.</b> : filiale de Netafim</li>
+        <li><b>Enza Zaden, Rijk Zwaan</b> : semences de tomate hybrides</li>
+      </ul></div>
+      <div class="carte"><h3>France</h3><ul>
+        <li><b>Leroy Merlin, Truffaut, Castorama</b> : matériel goutte-à-goutte grand public</li>
+        <li>Fournisseurs agricoles professionnels : liste à compléter</li>
+      </ul></div>
     </div>
   </section>
 

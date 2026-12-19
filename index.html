@@ -3,31 +3,133 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Les tomates de GSP Market</title>
+  <title>GSP AgriTech &amp; Trade</title>
+  <meta name="description" content="GSP AgriTech & Trade : vente et location de matériel agricole, services agricoles, irrigation et commerce en Côte d'Ivoire.">
   <style>
-    body { margin: 0; font-family: Arial, sans-serif; color: #333; background: #fffaf5; line-height: 1.6; }
-    header { background: #c0392b; color: white; text-align: center; padding: 40px 16px; }
-    header h1 { margin: 0; font-size: 2em; }
-    section { max-width: 900px; margin: auto; padding: 30px 16px; }
-    h2 { color: #c0392b; }
-    img { width: 100%; border-radius: 12px; margin: 10px 0; }
-    .etape { background: white; border-left: 6px solid #27ae60; padding: 12px 16px; margin: 12px 0; border-radius: 8px; }
-    .bouton { display: inline-block; background: #27ae60; color: white; padding: 12px 24px; border-radius: 30px; text-decoration: none; }
-    footer { background: #333; color: white; text-align: center; padding: 20px; }
+    :root { --vert: #1e6b3a; --vert-clair: #e8f3ec; --or: #d9a31a; --texte: #24302a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--texte); background: #fbfaf6; line-height: 1.65; }
+    a { color: var(--vert); }
+
+    .barre { background: white; border-bottom: 1px solid #e5e5e5; position: sticky; top: 0; z-index: 10; }
+    .barre-int { max-width: 1050px; margin: auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .marque { display: flex; align-items: center; gap: 10px; font-weight: bold; font-size: 1.15em; color: var(--vert); text-decoration: none; }
+    .logo { height: 48px; width: auto; display: block; }
+    nav a { margin-left: 14px; text-decoration: none; font-size: 0.95em; color: var(--texte); }
+    nav a:hover { color: var(--vert); }
+
+    .hero { text-align: center; padding: 40px 16px 50px; background: white; border-bottom: 6px solid var(--vert); }
+    .hero img { width: 100%; max-width: 720px; height: auto; display: block; margin: 0 auto 24px; }
+    .hero h1 { position: absolute; left: -9999px; }
+    .bouton { display: inline-block; background: var(--or); color: #1d1d1d; padding: 13px 28px; border-radius: 30px; text-decoration: none; font-weight: bold; }
+
+    section { max-width: 1050px; margin: auto; padding: 55px 16px; }
+    h2 { color: var(--vert); font-size: 1.8em; margin-top: 0; }
+    .intro p { font-size: 1.05em; max-width: 820px; }
+    .public { background: var(--vert-clair); border-radius: 12px; padding: 18px 22px; margin-top: 20px; }
+
+    .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .carte { background: white; border-radius: 12px; padding: 22px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); border-top: 5px solid var(--or); }
+    .carte .num { display: inline-block; width: 34px; height: 34px; border-radius: 50%; background: var(--vert); color: white; text-align: center; line-height: 34px; font-weight: bold; margin-bottom: 8px; }
+    .carte h3 { margin: 4px 0 8px; color: var(--vert); }
+    .carte p { margin: 0; }
+
+    .vision { background: var(--vert); color: white; }
+    .vision-int { max-width: 1050px; margin: auto; padding: 55px 16px; }
+    .vision h2 { color: var(--or); }
+    .vision p { max-width: 820px; font-size: 1.05em; }
+
+    .contact { text-align: center; }
+    footer { background: #16261c; color: #d8e2dc; text-align: center; padding: 26px 16px; font-size: 0.95em; }
+
+    @media (max-width: 600px) {
+      .hero { padding: 24px 16px 36px; }
+      nav a { margin: 0 12px 0 0; }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Les tomates de GSP Market</h1>
-    <p>Fraîches, savoureuses, cultivées avec soin</p>
+
+  <div class="barre">
+    <div class="barre-int">
+      <a class="marque" href="#">
+        <img class="logo" src="logo-petit.jpg" alt="Logo GSP AgriTech &amp; Trade">
+      </a>
+      <nav>
+        <a href="#presentation">Présentation</a>
+        <a href="#activites">Activités</a>
+        <a href="#vision">Vision</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="hero">
+    <h1>GSP AgriTech &amp; Trade</h1>
+    <img src="logo.jpg" alt="GSP AgriTech &amp; Trade : équipements, services, solutions agricoles. Votre partenaire pour une agriculture moderne, performante et durable.">
+    <a class="bouton" href="#activites">Découvrir nos activités</a>
   </header>
-  <section>
-    <h2>Nos tomates</h2>
-    <img src="pexels-bae-jun-193018126-40209261.jpg" alt="Nos tomates" onerror="this.style.display='none'">
-    <p>Des tomates rouges, juteuses et pleines de goût, récoltées à maturité pour vous offrir le meilleur de la saison.</p>
+
+  <section id="presentation" class="intro">
+    <h2>Qui sommes-nous ?</h2>
+    <p>GSP AgriTech &amp; Trade est une entreprise ivoirienne spécialisée dans la commercialisation d’équipements agricoles, la fourniture de solutions technologiques et la prestation de services destinés au secteur agricole.</p>
+    <p>Notre mission est de contribuer à la modernisation et au développement de l’agriculture en proposant des équipements performants, des solutions accessibles et des prestations adaptées aux besoins de tous les acteurs du monde agricole.</p>
+    <div class="public">
+      Nous nous adressons aussi bien aux professionnels qu’aux particuliers disposant d’exploitations agricoles, notamment les <b>agriculteurs</b>, les <b>planteurs</b>, les <b>entrepreneurs agricoles</b>, les <b>coopératives</b> et les <b>entreprises spécialisées</b>.
+    </div>
   </section>
-  <section>
-    <h2>Du champ au magasin</h2>
-    <img src="pexels-nc-farm-bureau-mark-8877376.jpg" alt="Notre champ" onerror="this.style.display='none'">
-    <div class="etape"><b>1. La plantation :</b> nos plants grandissent en plein soleil, dans une terre bien entretenue.</div>
-    <div class="etape"><b>2. La culture :</b> nous arrosons et surveillons chaque plant avec attention.</div>
+
+  <section id="activites">
+    <h2>Nos domaines d’activité</h2>
+    <div class="grille">
+      <div class="carte">
+        <span class="num">1</span>
+        <h3>Vente de matériel agricole</h3>
+        <p>Commercialisation de tracteurs, motoculteurs, moissonneuses-batteuses, machines agricoles, accessoires et pièces détachées.</p>
+      </div>
+      <div class="carte">
+        <span class="num">2</span>
+        <h3>Location d’équipements agricoles</h3>
+        <p>Mise à disposition de tracteurs, d’engins et de machines agricoles pour les exploitants et les professionnels.</p>
+      </div>
+      <div class="carte">
+        <span class="num">3</span>
+        <h3>Prestations de services agricoles</h3>
+        <p>Labour, préparation des sols, mécanisation et réalisation de différents travaux agricoles.</p>
+      </div>
+      <div class="carte">
+        <span class="num">4</span>
+        <h3>Solutions technologiques agricoles</h3>
+        <p>Fourniture de systèmes d’irrigation, d’équipements modernes et de technologies destinées à améliorer la productivité agricole.</p>
+      </div>
+      <div class="carte">
+        <span class="num">5</span>
+        <h3>Commerce et distribution</h3>
+        <p>Importation, exportation et distribution de matériels, d’équipements et de produits destinés au secteur agricole.</p>
+      </div>
+    </div>
+  </section>
+
+  <div id="vision" class="vision">
+    <div class="vision-int">
+      <h2>Notre vision</h2>
+      <p>Construire une entreprise agricole de référence en Côte d’Ivoire, reconnue pour la qualité de ses équipements, la fiabilité de ses services et son engagement envers le développement du secteur agricole.</p>
+      <p>Notre ambition est de faciliter l’accès à la mécanisation agricole, d’accompagner les exploitants dans leurs activités et de contribuer à l’amélioration de la productivité agricole.</p>
+      <p>À long terme, GSP AgriTech &amp; Trade ambitionne d’étendre progressivement ses activités aux différents pays de la sous-région ouest-africaine et de devenir un partenaire incontournable de la modernisation agricole en Afrique.</p>
+    </div>
+  </div>
+
+  <section id="contact" class="contact">
+    <h2>Contactez-nous</h2>
+    <p>Un projet, un besoin en matériel ou en services agricoles ? Parlons-en.</p>
+    <!-- Remplacer par le vrai numéro et le vrai e-mail -->
+    <a class="bouton" href="tel:+2250000000000">Nous appeler</a>
+  </section>
+
+  <footer>
+    <b>GSP AgriTech &amp; Trade</b> : votre partenaire pour une agriculture moderne, performante et durable.<br>
+    © 2026 GSP AgriTech &amp; Trade, Côte d’Ivoire
+  </footer>
+
+</body>
+</html>
